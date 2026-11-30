@@ -4,11 +4,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=500&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=600&height=48&lines=Full-stack%20developer;Building%20things%20for%20the%20web;Always%20learning" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Full Stack Developer | React.js, Next.js, TypeScript | Node.js, NestJS , Mongo db & PostgreSQL</h3>
+<h3 align="center">Full Stack Developer | React.js, Next.js, TypeScript | Node.js, NestJS , Mongodb & PostgreSQL</h3>
 
 ## About Me
 
-Full Stack Developer from Egypt specializing in React.js, Next.js, and TypeScript. I build modern, responsive web applications with a focus on clean code, scalable frontend architecture, and seamless user experiences. I also develop backend APIs and services using Node.js, NestJS, Express.js, and databases.
+Full Stack Developer specializing in React.js, Next.js, and TypeScript. I build modern, scalable, and responsive web applications with a strong focus on frontend architecture, clean code, and user experience. I also develop backend applications and REST APIs using Node.js, NestJS, and Express.js, with experience working with PostgreSQL and MongoDB.
 
 ## Connect with me
 
