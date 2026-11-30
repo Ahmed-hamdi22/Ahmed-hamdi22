@@ -1,7 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-Hi! I’m Ahmed Hamdi, a Frontend Developer specialized in React.js & Next.js.<br>I build scalable, responsive, and user-friendly web apps with TypeScript, Tailwind CSS, Redux, and React Query.<br><br>I’m passionate about clean code, modern UI/UX, and creating high-quality digital experiences.
-
+Hi! I'm Ahmed Hamdi, a Full Stack Developer from Egypt, specializing in React.js, Next.js, and TypeScript. I build modern, scalable web applications with a strong focus on frontend development, while also developing backend APIs and services using Node.js, NestJS, and Express.js.<br><br>I'm passionate about clean code, scalable architecture, and building reliable, user-friendly web experiences.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/ahmed-hamdi-86ab2b23a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahmed255hamdi@gmail.com) 
