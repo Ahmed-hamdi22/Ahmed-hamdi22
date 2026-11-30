@@ -1,10 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0D1117%2C100%3A10B981&height=180&section=header&text=Ahmed%20Hamdi&fontSize=41&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer%20%20React.js%20%E2%80%A2%20Next.js%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Nest.js&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0D1117%2C100%3A10B981&height=180&section=header&text=Ahmed%20Hamdi&fontSize=41&fontColor=FFFFFF&fontAlignY=35&desc=React.js%20%E2%80%A2%20Next.js%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Nest.js&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Header banner" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=500&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=600&height=48&lines=Full-stack%20developer;Building%20things%20for%20the%20web;Always%20learning" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Full Stack Developer | React.js, Next.js, TypeScript | Node.js, NestJS , Mongodb & PostgreSQL</h3>
+<h3 align="center">Full Stack Developer | React.js, Next.js, TypeScript | Node.js, NestJS , Mongo db & PostgreSQL</h3>
 
 ## About Me
 
@@ -21,7 +21,7 @@ Full Stack Developer specializing in React.js, Next.js, and TypeScript. I build 
 ## Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,go,php,cpp,css,html,redux,vite,tailwind,sass,nextjs,react,bootstrap,nodejs,mongodb,express,laravel,postgres,firebase,prisma,redis,mysql,linux,vscode,docker,github,git,postman&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,go,php,cpp,css,html,redux,vite,tailwind,sass,nextjs,react,bootstrap,nodejs,mongodb,express,laravel,postgres,firebase,prisma,redis,mysql,linux,vscode,docker,github,git,postman,jest&perline=10" alt="Tech stack" />
 </p>
 
 ## GitHub Stats
@@ -41,10 +41,4 @@ Full Stack Developer specializing in React.js, Next.js, and TypeScript. I build 
   <img src="https://img.shields.io/badge/Followers-C%20%C2%B7%208-8B949E?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCOTQ5RSI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Followers trophy: C" />
   <img src="https://img.shields.io/badge/Repositories-SS%20%C2%B7%2045-F5C542?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y1QzU0MiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Repositories trophy: SS" />
   <img src="https://img.shields.io/badge/Experience-AAA%20%C2%B7%204%20yr-B8C4D6?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Experience trophy: AAA" />
-</p>
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/output/github-snake.svg" alt="Contribution snake" />
 </p>
