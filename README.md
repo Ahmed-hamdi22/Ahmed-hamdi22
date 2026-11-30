@@ -42,9 +42,3 @@ Full Stack Developer specializing in React.js, Next.js, and TypeScript. I build 
   <img src="https://img.shields.io/badge/Repositories-SS%20%C2%B7%2045-F5C542?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y1QzU0MiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Repositories trophy: SS" />
   <img src="https://img.shields.io/badge/Experience-AAA%20%C2%B7%204%20yr-B8C4D6?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Experience trophy: AAA" />
 </p>
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/output/github-snake.svg" alt="Contribution snake" />
-</p>
