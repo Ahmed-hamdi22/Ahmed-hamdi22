@@ -1,18 +1,50 @@
-## Hi there 👋
-# 💫 About Me:
-Hi! I'm Ahmed Hamdi, a Full Stack Developer from Egypt, specializing in React.js, Next.js, and TypeScript. I build modern, scalable web applications with a strong focus on frontend development, while also developing backend APIs and services using Node.js, NestJS, and Express.js.<br><br>I'm passionate about clean code, scalable architecture, and building reliable, user-friendly web experiences.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0D1117%2C100%3A10B981&height=180&section=header&text=Ahmed%20Hamdi&fontSize=41&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer%20%20React.js%20%E2%80%A2%20Next.js%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Nest.js&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Header banner" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/ahmed-hamdi-86ab2b23a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahmed255hamdi@gmail.com) 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=500&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=600&height=48&lines=Full-stack%20developer;Building%20things%20for%20the%20web;Always%20learning" alt="Typing SVG" />
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SolidJS](https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Ahmed-hamdi22&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Ahmed-hamdi22&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-hamdi22&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+<h3 align="center">Full Stack Developer | React.js, Next.js, TypeScript | Node.js, NestJS , Mongo db & PostgreSQL</h3>
 
----
-[![](https://visitcount.itsvg.in/api?id=Ahmed-hamdi22&icon=0&color=0)](https://visitcount.itsvg.in)
+## About Me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Full Stack Developer from Egypt specializing in React.js, Next.js, and TypeScript. I build modern, responsive web applications with a focus on clean code, scalable frontend architecture, and seamless user experiences. I also develop backend APIs and services using Node.js, NestJS, Express.js, and databases.
+
+## Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/ahmed-hamdi25/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ahmed-portfolio-lac.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:ahmed255hamdi@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+## Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,go,php,cpp,css,html,redux,vite,tailwind,sass,nextjs,react,bootstrap,nodejs,mongodb,express,laravel,postgres,firebase,prisma,redis,mysql,linux,vscode,docker,github,git,postman&perline=10" alt="Tech stack" />
+</p>
+
+## GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmed-hamdi22&show_icons=true&bg_color=151515&title_color=FFFFFF&text_color=9F9F9F&icon_color=79FF97&border_color=E4E2E2&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-hamdi22&layout=compact&bg_color=151515&title_color=FFFFFF&text_color=9F9F9F&icon_color=79FF97&border_color=E4E2E2&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ahmed-hamdi22&background=151515&border=E4E2E2&stroke=E4E2E2&ring=79FF97&fire=79FF97&currStreakLabel=79FF97&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9F9F9F&dates=9F9F9F&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Commits-AA%20%C2%B7%20486-B8C4D6?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Commits trophy: AA" />
+  <img src="https://img.shields.io/badge/Pull%20Requests-A%20%C2%B7%2025-B8C4D6?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Pull Requests trophy: A" />
+  <img src="https://img.shields.io/badge/Followers-C%20%C2%B7%208-8B949E?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCOTQ5RSI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Followers trophy: C" />
+  <img src="https://img.shields.io/badge/Repositories-SS%20%C2%B7%2045-F5C542?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y1QzU0MiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Repositories trophy: SS" />
+  <img src="https://img.shields.io/badge/Experience-AAA%20%C2%B7%204%20yr-B8C4D6?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Experience trophy: AAA" />
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/output/github-snake.svg" alt="Contribution snake" />
+</p>
