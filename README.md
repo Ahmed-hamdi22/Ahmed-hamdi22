@@ -1,44 +1,86 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0D1117%2C100%3A10B981&height=180&section=header&text=Ahmed%20Hamdi&fontSize=41&fontColor=FFFFFF&fontAlignY=35&desc=React.js%20%E2%80%A2%20Next.js%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Nest.js&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Header banner" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/header-light.svg" alt="Ahmed Hamdi, Full Stack Developer in Cairo" width="100%">
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=500&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=600&height=48&lines=Full-stack%20developer;Building%20things%20for%20the%20web;Always%20learning" alt="Typing SVG" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/about-light.svg" alt="git log of what Ahmed is building, learning and shipping" width="100%">
+</picture>
 
-<h3 align="center">Full Stack Developer | React.js, Next.js, TypeScript | Node.js, NestJS , Mongo db & PostgreSQL</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/stack-light.svg" alt="Ahmed's stack: React, Next.js, TypeScript, Node.js, NestJS, MongoDB, PostgreSQL" width="100%">
+</picture>
 
-## About Me
+<table>
+<tr>
+<td width="49%" align="center" valign="top"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/stats-light.svg" alt="Ahmed's GitHub stats as towers of blocks" width="100%">
+</picture></td>
+<td width="49%" align="center" valign="top"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/languages-light.svg" alt="The languages Ahmed writes most" width="100%">
+</picture></td>
+</tr>
+</table>
 
-Full Stack Developer specializing in React.js, Next.js, and TypeScript. I build modern, scalable, and responsive web applications with a strong focus on frontend architecture, clean code, and user experience. I also develop backend applications and REST APIs using Node.js, NestJS, and Express.js, with experience working with PostgreSQL and MongoDB.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/streak-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/streak-light.svg" alt="Ahmed's contribution year and longest streak" width="100%">
+</picture>
 
-## Connect with me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/projects-heading-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/projects-heading-light.svg" alt="Projects heading" width="100%">
+</picture>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/ahmed-hamdi25/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://ahmed-portfolio-lac.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:ahmed255hamdi@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<table>
+<tr>
+<td width="49%" align="center" valign="top"><a href="https://github.com/Ahmed-hamdi22"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/project-1-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/project-1-light.svg" alt="Project Tracker - Multi-tenant project management platform, freelance for Imam Abdulrahman Bin Faisal University." width="100%">
+</picture></a></td>
+<td width="49%" align="center" valign="top"><a href="https://sooqkasem.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/project-2-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/project-2-light.svg" alt="Sooq Kasem - Arabic fresh-produce store, RTL from the first component." width="100%">
+</picture></a></td>
+</tr>
+<tr>
+<td width="49%" align="center" valign="top"><a href="https://sanda-ten.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/project-3-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/project-3-light.svg" alt="Sanda - Hiring and shift management for part-time teams." width="100%">
+</picture></a></td>
+<td width="49%" align="center" valign="top"><a href="https://e-commerce-flower-shop-ulqj.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/project-4-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/project-4-light.svg" alt="E-Commerce Flower Shop - Bilingual EN/AR flower shop on Next.js 14, direction switching with next-intl." width="100%">
+</picture></a></td>
+</tr>
+</table>
 
-## Tech Stack
+<table>
+<tr>
+<td width="23%" align="center" valign="top"><a href="https://github.com/Ahmed-hamdi22"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/link-1-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/link-1-light.svg" alt="GitHub" width="100%">
+</picture></a></td>
+<td width="23%" align="center" valign="top"><a href="https://linkedin.com/in/ahmed-hamdi25"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/link-2-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/link-2-light.svg" alt="LinkedIn" width="100%">
+</picture></a></td>
+<td width="23%" align="center" valign="top"><a href="https://ahmed-hamdi-dev.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/link-3-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/link-3-light.svg" alt="Portfolio" width="100%">
+</picture></a></td>
+<td width="23%" align="center" valign="top"><a href="mailto:ahmedhamdi.swe@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/link-4-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/link-4-light.svg" alt="Email" width="100%">
+</picture></a></td>
+</tr>
+</table>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,go,php,cpp,css,html,redux,vite,tailwind,sass,nextjs,react,bootstrap,nodejs,mongodb,express,laravel,postgres,firebase,prisma,redis,mysql,linux,vscode,docker,github,git,postman,jest&perline=10" alt="Tech stack" />
-</p>
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmed-hamdi22&show_icons=true&bg_color=151515&title_color=FFFFFF&text_color=9F9F9F&icon_color=79FF97&border_color=E4E2E2&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-hamdi22&layout=compact&bg_color=151515&title_color=FFFFFF&text_color=9F9F9F&icon_color=79FF97&border_color=E4E2E2&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ahmed-hamdi22&background=151515&border=E4E2E2&stroke=E4E2E2&ring=79FF97&fire=79FF97&currStreakLabel=79FF97&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9F9F9F&dates=9F9F9F&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Commits-AA%20%C2%B7%20486-B8C4D6?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Commits trophy: AA" />
-  <img src="https://img.shields.io/badge/Pull%20Requests-A%20%C2%B7%2025-B8C4D6?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Pull Requests trophy: A" />
-  <img src="https://img.shields.io/badge/Followers-C%20%C2%B7%208-8B949E?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCOTQ5RSI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Followers trophy: C" />
-  <img src="https://img.shields.io/badge/Repositories-SS%20%C2%B7%2045-F5C542?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y1QzU0MiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Repositories trophy: SS" />
-  <img src="https://img.shields.io/badge/Experience-AAA%20%C2%B7%204%20yr-B8C4D6?style=for-the-badge&labelColor=151515&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0I4QzRENiI%2BPHBhdGggZD0iTTcgMmgxMHYyaDR2M2E1IDUgMCAwIDEtNC40IDUgNSA1IDAgMCAxLTMuNiAzLjlWMThoM3YySDh2LTJoM3YtMi4xQTUgNSAwIDAgMSA3LjQgMTIgNSA1IDAgMCAxIDMgN1Y0aDRWMnpNNSA2djFhMyAzIDAgMCAwIDIgMi44VjZINXptMTIgMHYzLjhBMyAzIDAgMCAwIDE5IDdWNmgtMnoiLz48cmVjdCB4PSI2IiB5PSIyMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIiIHJ4PSIxIi8%2BPC9zdmc%2B" alt="Experience trophy: AAA" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/footer-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/footer-light.svg" alt="git push origin main, everything up-to-date" width="100%">
+</picture>
