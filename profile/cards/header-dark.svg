@@ -1858,6 +1858,6 @@
 <rect class="sq pop" style="animation-delay:2.442s" x="1182" y="242" width="23" height="23" rx="4" fill="#79C0FF"/>
 <rect class="sq fade" style="animation-delay:0.840s" x="1207" y="242" width="23" height="23" rx="4" fill="#161B22"/>
 <g clip-path="url(#nameclip)"><rect class="sweeprect" x="167" y="92" width="200" height="173" fill="url(#sweep)"/></g>
-<text class="fg fade" style="animation-delay:1.430s" x="407" y="329" font-size="22">Full Stack Developer · React · Next.js · Node</text>
+<text class="fg fade" style="animation-delay:1.430s" x="407" y="329" font-size="22">Full Stack Developer · React · Next.js · Nest.js</text>
 <text class="mut fade" style="animation-delay:1.820s" x="407" y="363" font-size="18">Cairo, Egypt</text>
 </svg>
