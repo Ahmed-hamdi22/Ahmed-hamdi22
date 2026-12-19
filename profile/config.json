@@ -186,5 +186,63 @@
   },
   "streakCard": {
     "showCurrentStreak": false
+  },
+  "theme": {
+    "light": {
+      "card": "#FFFFFF",
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "sub": "#59636E",
+      "tile": "#F6F8FA",
+      "pill": "#EAEEF2",
+      "shades": [
+        "#EFF2F5",
+        "#B6D5F5",
+        "#2F81F7",
+        "#0969DA",
+        "#0550AE"
+      ],
+      "avatarShades": [
+        "#FFFFFF",
+        "#A5C9F5",
+        "#0969DA",
+        "#0550AE"
+      ],
+      "contrib": [
+        "#EBEDF0",
+        "#9BE9A8",
+        "#40C463",
+        "#30A14E",
+        "#216E39"
+      ]
+    },
+    "dark": {
+      "card": "#0D1117",
+      "border": "#30363D",
+      "text": "#E6EDF3",
+      "sub": "#8B949E",
+      "tile": "#161B22",
+      "pill": "#21262D",
+      "shades": [
+        "#161B22",
+        "#0C2D6B",
+        "#1158C7",
+        "#2F81F7",
+        "#79C0FF"
+      ],
+      "avatarShades": [
+        "#0D1117",
+        "#0E3A66",
+        "#1F6FEB",
+        "#79C0FF"
+      ],
+      "contrib": [
+        "#161B22",
+        "#0E4429",
+        "#006D32",
+        "#26A641",
+        "#39D353"
+      ]
+    }
   }
 }
