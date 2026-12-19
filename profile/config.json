@@ -1,0 +1,190 @@
+{
+  "username": "Ahmed-hamdi22",
+  "repo": "Ahmed-hamdi22",
+  "branch": "main",
+  "name": "Ahmed Hamdi",
+  "shortName": "AHMED",
+  "role": "Full Stack Developer · React · Next.js · Node",
+  "location": "Cairo, Egypt",
+  "timezone": "Africa/Cairo",
+  "avatar": "avatar.jpg",
+  "avatarCrop": {
+    "left": 0.17,
+    "top": 0.04,
+    "width": 0.7,
+    "height": 0.7
+  },
+  "about": [
+    {
+      "message": "Building dashboards and Arabic-first storefronts in Next.js",
+      "date": "2026-12-19"
+    },
+    {
+      "message": "Learning: English toward B1, a little every day",
+      "date": "2026-12-01"
+    },
+    {
+      "message": "Shipped: Sooq Kasem, a live Arabic produce store",
+      "date": "2026-11-10"
+    },
+    {
+      "message": "Started: first freelance client work",
+      "date": "2025-01-15"
+    }
+  ],
+  "stack": [
+    {
+      "label": "React",
+      "icon": "react"
+    },
+    {
+      "label": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "label": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "label": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "label": "Tailwind CSS",
+      "icon": "tailwindcss"
+    },
+    {
+      "label": "shadcn/ui",
+      "icon": "shadcnui"
+    },
+    {
+      "label": "TanStack Query",
+      "icon": "tanstack"
+    },
+    {
+      "label": "Zod",
+      "icon": "zod"
+    },
+    {
+      "label": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "label": "Express",
+      "icon": "express"
+    },
+    {
+      "label": "NestJS",
+      "icon": "nestjs"
+    },
+    {
+      "label": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "label": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "label": "Prisma",
+      "icon": "prisma"
+    },
+    {
+      "label": "Docker",
+      "icon": "docker"
+    },
+    {
+      "label": "Git",
+      "icon": "git"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project Tracker",
+      "description": "Multi-tenant project management platform, freelance for Imam Abdulrahman Bin Faisal University.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "link": "https://github.com/Ahmed-hamdi22"
+    },
+    {
+      "name": "Sooq Kasem",
+      "description": "Arabic fresh-produce store, RTL from the first component.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "MongoDB",
+        "Stripe"
+      ],
+      "link": "https://sooqkasem.com"
+    },
+    {
+      "name": "Sanda",
+      "description": "Hiring and shift management for part-time teams.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Node.js",
+        "REST API"
+      ],
+      "link": "https://sanda-ten.vercel.app"
+    },
+    {
+      "name": "E-Commerce Flower Shop",
+      "description": "Bilingual EN/AR flower shop on Next.js 14, direction switching with next-intl.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js 14",
+        "i18n",
+        "Tailwind"
+      ],
+      "link": "https://e-commerce-flower-shop-ulqj.vercel.app"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "href": "https://github.com/Ahmed-hamdi22"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "href": "https://linkedin.com/in/ahmed-hamdi25",
+      "short": "in"
+    },
+    {
+      "label": "Portfolio",
+      "icon": "vercel",
+      "href": "https://ahmed-hamdi-dev.vercel.app"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "href": "mailto:ahmedhamdi.swe@gmail.com"
+    }
+  ],
+  "alt": {
+    "header": "Ahmed Hamdi, Full Stack Developer in Cairo",
+    "about": "git log of what Ahmed is building, learning and shipping",
+    "stack": "Ahmed's stack: React, Next.js, TypeScript, Node.js, NestJS, MongoDB, PostgreSQL",
+    "stats": "Ahmed's GitHub stats as towers of blocks",
+    "languages": "The languages Ahmed writes most",
+    "streak": "Ahmed's contribution year and longest streak",
+    "projects": "Projects heading",
+    "footer": "git push origin main, everything up-to-date"
+  },
+  "statsCard": {
+    "metrics": [
+      "commits",
+      "prs",
+      "repos"
+    ]
+  },
+  "streakCard": {
+    "showCurrentStreak": false
+  }
+}
