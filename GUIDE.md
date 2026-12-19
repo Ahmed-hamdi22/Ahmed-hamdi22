@@ -116,7 +116,11 @@ Settings → Actions → General → Workflow permissions → اختار **Read 
   لأنهم ٠). لو بقى عندك stars أو issues، زوّدها في `statsCard.metrics` في `config.json` وهتظهر لوحدها.
 - **صورة الوش**: لو القص مش مظبوط، جرّب صورة أوضح، أو غيّر السطر اللي فيه
   `position: sharp.strategy.attention` في `profile/render.mjs` إلى `position: 'centre'`.
-- **الألوان** في `profile/lib/cards.mjs` تحت `THEMES` (لايت ودارك).
+- **الألوان** كلها في مكان واحد: `theme` جوه `profile/config.json`، لايت ودارك. غيّر أي لون هناك واعمل push، والـAction هيعيد رسم الـ٣٢ كارت لوحدهم. مفيش داعي تلمس كود.
+  - `shades`: خمس درجات، من الأغمق للأفتح. الخامسة هي لون اسمك والأرقام المهمة.
+  - `contrib`: درجات مربعات الـcontributions بس.
+  - `avatarShades`: درجات صورة وشك.
+  - `card` / `border` / `text` / `sub` / `tile` / `pill`: خلفية الكارت والإطار والنص والأيقونات.
 - **الأنيميشن** كل ١٢ ثانية: يبني، يثبت، يمسح، يبني تاني. ومع `prefers-reduced-motion`
   الكارت بيظهر ثابت من غير حركة.
 - **لينكات الصور في الـREADME** كاملة على `raw.githubusercontent.com/.../main/...`
