@@ -6,16 +6,21 @@ import {
 
 const PAD = 44;
 
+// Default colours. profile/config.json -> "theme" overrides any of these keys.
 export const THEMES = {
   light: {
-    card: '#FBF3EC', border: '#EAD3CC', text: '#1E0B0C', sub: '#7A5E5A',
-    shades: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    tile: '#F6E9E3', pill: '#F1E2DD',
+    card: '#FFFFFF', border: '#D0D7DE', text: '#1F2328', sub: '#59636E',
+    shades: ['#EFF2F5', '#B6D5F5', '#2F81F7', '#0969DA', '#0550AE'],
+    tile: '#F6F8FA', pill: '#EAEEF2',
+    avatarShades: ['#FFFFFF', '#A5C9F5', '#0969DA', '#0550AE'],
+    contrib: ['#EBEDF0', '#9BE9A8', '#40C463', '#30A14E', '#216E39'],
   },
   dark: {
-    card: '#140A0B', border: '#2E1A1C', text: '#FBF3EC', sub: '#A98F8B',
-    shades: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    tile: '#1E0F10', pill: '#24100F',
+    card: '#0D1117', border: '#30363D', text: '#E6EDF3', sub: '#8B949E',
+    shades: ['#161B22', '#0C2D6B', '#1158C7', '#2F81F7', '#79C0FF'],
+    tile: '#161B22', pill: '#21262D',
+    avatarShades: ['#0D1117', '#0E3A66', '#1F6FEB', '#79C0FF'],
+    contrib: ['#161B22', '#0E4429', '#006D32', '#26A641', '#39D353'],
   },
 };
 
@@ -157,7 +162,7 @@ export async function stack(ctx) {
     const d = (i / items.length) * BUILD;
     const logo = icons[item.icon];
     const inner = logo
-      ? icon(logo.path, x + tileW / 2 - 21, y + 22, 42, c.text)
+      ? icon(logo.path, x + tileW / 2 - 21, y + 22, 42, (logo.hex ? '#' + logo.hex : c.text))
       : `<g><rect x="${x + tileW / 2 - 21}" y="${y + 22}" width="42" height="42" rx="9" fill="none" stroke="${c.sub}" stroke-width="1.5"/>
 <text x="${x + tileW / 2}" y="${y + 51}" text-anchor="middle" font-size="17" fill="${c.text}">${esc(item.label.slice(0, 2))}</text></g>`;
     parts.push(`<g class="flip" ${delay(d)}>
@@ -293,9 +298,9 @@ export async function streak(ctx) {
     const x = gx + col * (cell + gap);
     const y = gy + row * (cell + gap);
     if (longestSet.has(day.d)) {
-      parts.push(`<rect class="sq pop" ${delay(0.4 + longestList.indexOf(day.d) * 0.05)} x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${c.shades[4]}" stroke="${c.text}" stroke-width="1" stroke-opacity="0.55"/>`);
+      parts.push(`<rect class="sq pop" ${delay(0.4 + longestList.indexOf(day.d) * 0.05)} x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${(c.contrib||c.shades)[4]}" stroke="${c.text}" stroke-width="1" stroke-opacity="0.55"/>`);
     } else {
-      const shade = day.c === 0 ? c.shades[0] : c.shades[Math.min(3, 1 + Math.floor(day.c / 5))];
+      const cr = c.contrib || c.shades; const shade = day.c === 0 ? cr[0] : cr[Math.min(3, 1 + Math.floor(day.c / 5))];
       parts.push(`<rect class="sq fade" ${delay((i / days.length) * 0.5)} x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${shade}"/>`);
     }
   });
@@ -307,10 +312,10 @@ export async function streak(ctx) {
   parts.push(`<text class="fg" x="${px}" y="120" font-size="46">${data.contributions.total}</text>
 <text class="mut" x="${px}" y="144" font-size="14">contributions in the last year</text>
 <text class="fg" x="${px}" y="190" font-size="15">longest streak</text>
-<text x="${px}" y="218" font-size="26" fill="${c.shades[4]}">${longest.len} days</text>
+<text x="${px}" y="218" font-size="26" fill="${(c.contrib||c.shades)[4]}">${longest.len} days</text>
 <text class="mut" x="${px}" y="238" font-size="12">${esc(longest.start || '')} to ${esc(longest.end || '')}</text>
 ${showCurrent ? `<text class="fg" x="${px}" y="272" font-size="15">current streak</text>
-<text x="${px}" y="300" font-size="26" fill="${c.shades[3]}">${data.contributions.currentStreak.len} days</text>` : ''}`);
+<text x="${px}" y="300" font-size="26" fill="${(c.contrib||c.shades)[3]}">${data.contributions.currentStreak.len} days</text>` : ''}`);
 
   const body = `${label(PAD, 50, 'contributions')}\n${parts.join('\n')}
 <text class="mut" x="${PAD}" y="304" font-size="12">github.com/${esc(config.username)} · updated ${esc(String(data.fetchedAt || '').slice(0, 10))}</text>
@@ -335,7 +340,7 @@ ${squares}`;
 // ------------------------------------------------------------ 8. project card
 
 export async function project(ctx, index) {
-  const { c, config } = ctx;
+  const { c, config, langColors } = ctx;
   const W = 630, H = 220;
   const p = config.projects[index];
   const texts = [p.name, p.description, p.language, ...p.tags, String(index + 1).padStart(2, '0')];
@@ -346,7 +351,7 @@ export async function project(ctx, index) {
   desc.forEach((line, i) => {
     parts.push(`<text class="mut fade" ${delay(0.12 + i * 0.05)} x="${PAD}" y="${92 + i * 22}" font-size="15">${esc(line)}</text>`);
   });
-  parts.push(`<circle class="fade" ${delay(0.25)} cx="${PAD + 5}" cy="155" r="5" fill="${c.shades[4]}"/>
+  parts.push(`<circle class="fade" ${delay(0.25)} cx="${PAD + 5}" cy="155" r="5" fill="${(langColors && langColors[p.language]) || c.shades[4]}"/>
 <text class="fg fade" ${delay(0.25)} x="${PAD + 18}" y="160" font-size="14">${esc(p.language)}</text>`);
 
   let tx = PAD;
@@ -390,7 +395,7 @@ export async function footer(ctx) {
   for (let i = 0; i < n; i++) {
     const x = PAD + i * (cell + gap);
     const on = i < n - 3;
-    parts.push(`<rect class="sq pop" ${delay((i / n) * BUILD)} x="${x}" y="76" width="${cell}" height="${cell}" rx="3" fill="${on ? c.shades[3] : c.shades[0]}"/>`);
+    parts.push(`<rect class="sq pop" ${delay((i / n) * BUILD)} x="${x}" y="76" width="${cell}" height="${cell}" rx="3" fill="${on ? (c.contrib||c.shades)[3] : (c.contrib||c.shades)[0]}"/>`);
   }
   const body = `<text class="fg" x="${PAD}" y="56" font-size="19">$ git push origin main</text>
 <text class="mut" x="1236" y="56" font-size="14" text-anchor="end">${esc(config.username)}</text>

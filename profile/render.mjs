@@ -127,7 +127,7 @@ const iconKey = (slug) => 'si' + slug.charAt(0).toUpperCase() + slug.slice(1);
 const icons = {};
 for (const slug of [...new Set([...config.stack.map((s) => s.icon), ...config.links.map((l) => l.icon)])]) {
   const found = simpleIcons[iconKey(slug)];
-  if (found) icons[slug] = { title: found.title, path: found.path };
+  if (found) icons[slug] = { title: found.title, path: found.path, hex: found.hex };
 }
 
 // ---------------------------------------------------------------- cards
@@ -135,7 +135,11 @@ for (const slug of [...new Set([...config.stack.map((s) => s.icon), ...config.li
 await fs.mkdir(CARDS, { recursive: true });
 
 const written = [];
-for (const [themeName, colors] of Object.entries(THEMES)) {
+const themes = {};
+for (const [name, defaults] of Object.entries(THEMES)) {
+  themes[name] = { ...defaults, ...((config.theme && config.theme[name]) || {}) };
+}
+for (const [themeName, colors] of Object.entries(themes)) {
   const c = { ...colors, palette: ramp(colors.shades, 7) };
   const ctx = {
     c,
@@ -143,7 +147,8 @@ for (const [themeName, colors] of Object.entries(THEMES)) {
     data,
     sample: isSample,
     icons,
-    avatar: { cells: avatar.cells, palette: ramp(colors.shades, 7) },
+    langColors: { TypeScript: '#3178C6', JavaScript: '#F1E05A', HTML: '#E34C26', CSS: '#563D7C', PHP: '#4F5D95', SCSS: '#C6538C', Python: '#3572A5', Shell: '#89E051' },
+    avatar: { cells: avatar.cells, palette: ramp(colors.avatarShades || colors.shades, 7) },
     fontFormat: LOCAL_FONT ? 'truetype' : 'woff2',
     fontFamily: LOCAL_FONT ? 'JetBrains Mono' : null,
   };
@@ -232,8 +237,8 @@ const preview = `<!doctype html>
   .pairs{display:flex;gap:18px}
   .links{display:flex;gap:18px}
   .pairs figure,.links figure{flex:1;margin-bottom:8px}
-  .light{background:#FBF3EC;color:#1E0B0C}
-  .dark{background:#140A0B;color:#FBF3EC}
+  .light{background:#FFFFFF;color:#1F2328}
+  .dark{background:#0D1117;color:#E6EDF3}
   @media (max-width:920px){.wrap{width:auto;padding:0 16px}}
 </style>
 </head>
