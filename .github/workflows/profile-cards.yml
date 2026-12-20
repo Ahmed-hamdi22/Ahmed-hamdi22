@@ -35,15 +35,19 @@ jobs:
       - name: Fetch my GitHub numbers
         run: node profile/fetch.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # PROFILE_TOKEN is a personal access token (classic, `repo` scope)
+          # added by Ahmed as an Actions secret. With it, totals include his
+          # private repos. Without it, the default GITHUB_TOKEN is scoped to
+          # this repository only and totals cover public repos only.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Draw the cards
         run: node profile/render.mjs
 
       - name: Commit if anything changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Ahmed-hamdi22"
+          git config user.email "ahmed255hamdi@gmail.com"
           git add README.md profile/cards
           if git diff --staged --quiet; then
             echo "Nothing changed today."
