@@ -3,9 +3,9 @@
   "repo": "Ahmed-hamdi22",
   "branch": "main",
   "name": "Ahmed Hamdi",
-  "shortName": "AHMED",
-  "role": "Full Stack Developer · React · Next.js · Node",
-  "location": "Cairo, Egypt",
+  "shortName": "AHMED HAMDI",
+  "role": "Full Stack Developer · React · Next.js · Nest",
+  "location": "Cairo, Egypt · Open to frontend & full-stack roles",
   "timezone": "Africa/Cairo",
   "avatar": "avatar.jpg",
   "avatarCrop": {
@@ -20,15 +20,11 @@
       "date": "2026-12-19"
     },
     {
-      "message": "Learning: English toward B1, a little every day",
-      "date": "2026-12-01"
-    },
-    {
       "message": "Shipped: Sooq Kasem, a live Arabic produce store",
       "date": "2026-11-10"
     },
     {
-      "message": "Started: first freelance client work",
+      "message": "First client work shipped",
       "date": "2025-01-15"
     }
   ],
@@ -112,7 +108,7 @@
     },
     {
       "name": "Sooq Kasem",
-      "description": "Arabic fresh-produce store, RTL from the first component.",
+      "description": "Live Arabic fresh-produce store with WhatsApp ordering and an admin dashboard.",
       "language": "TypeScript",
       "tags": [
         "Next.js",
@@ -134,7 +130,7 @@
     },
     {
       "name": "E-Commerce Flower Shop",
-      "description": "Bilingual EN/AR flower shop on Next.js 14, direction switching with next-intl.",
+      "description": "Bilingual EN/AR flower shop on Next.js 14, RTL/LTR switching with next-intl.",
       "language": "TypeScript",
       "tags": [
         "Next.js 14",
@@ -164,18 +160,22 @@
     {
       "label": "Email",
       "icon": "gmail",
-      "href": "mailto:ahmedhamdi.swe@gmail.com"
+      "href": "mailto:ahmed255hamdi@gmail.com"
     }
   ],
   "alt": {
     "header": "Ahmed Hamdi, Full Stack Developer in Cairo",
-    "about": "git log of what Ahmed is building, learning and shipping",
+    "about": "git log of what Ahmed is building and shipping",
     "stack": "Ahmed's stack: React, Next.js, TypeScript, Node.js, NestJS, MongoDB, PostgreSQL",
     "stats": "Ahmed's GitHub stats as towers of blocks",
     "languages": "The languages Ahmed writes most",
     "streak": "Ahmed's contribution year and longest streak",
     "projects": "Projects heading",
-    "footer": "git push origin main, everything up-to-date"
+    "footer": "git push origin main",
+    "build": "What Ahmed builds: dashboards, Arabic-first storefronts, admin panels, REST APIs, auth and payments",
+    "current": "Project Tracker, the project Ahmed is building now",
+    "character": "Ahmed Hamdi at a glance",
+    "cta": "Open to frontend and full-stack roles, let's build something - email Ahmed"
   },
   "statsCard": {
     "metrics": [
@@ -209,12 +209,18 @@
         "#0550AE"
       ],
       "contrib": [
-        "#EBEDF0",
-        "#9BE9A8",
-        "#40C463",
-        "#30A14E",
-        "#216E39"
-      ]
+        "#EFF2F5",
+        "#B6D5F5",
+        "#2F81F7",
+        "#0969DA",
+        "#0550AE"
+      ],
+      "headerGradient": [
+        "#5B9BD5",
+        "#3E7CB1",
+        "#2F6F9F"
+      ],
+      "accent": "#D97B3F"
     },
     "dark": {
       "card": "#0D1117",
@@ -231,18 +237,114 @@
         "#79C0FF"
       ],
       "avatarShades": [
-        "#0D1117",
+        "#12395C",
         "#0E3A66",
         "#1F6FEB",
         "#79C0FF"
       ],
       "contrib": [
         "#161B22",
-        "#0E4429",
-        "#006D32",
-        "#26A641",
-        "#39D353"
-      ]
+        "#0C2D6B",
+        "#1158C7",
+        "#2F81F7",
+        "#79C0FF"
+      ],
+      "headerGradient": [
+        "#79C0FF",
+        "#58A6FF",
+        "#3E7CB1"
+      ],
+      "accent": "#E8935C"
     }
+  },
+  "footerNote": "ahmed255hamdi@gmail.com",
+  "featuredProject": 0,
+  "build": [
+    {
+      "title": "Dashboards",
+      "text": "Project-health and overdue-task views in Chart.js and Recharts"
+    },
+    {
+      "title": "Arabic-first storefronts",
+      "text": "RTL from the first component, WhatsApp ordering"
+    },
+    {
+      "title": "Admin panels",
+      "text": "Role-based access on a multi-tenant model"
+    },
+    {
+      "title": "REST APIs",
+      "text": "Node, Express and NestJS over MongoDB and PostgreSQL"
+    },
+    {
+      "title": "Auth flows",
+      "text": "Sessions, and login errors that never reveal whether an email exists"
+    },
+    {
+      "title": "Payments",
+      "text": "Stripe checkout and cash on delivery"
+    }
+  ],
+  "current": {
+    "title": "Project Tracker",
+    "meta": "Multi-tenant project management · freelance for Imam Abdulrahman Bin Faisal University",
+    "paragraph": "An internal project-management platform built for a university. A top-level view sits above everything: every open project, how far each one has progressed, and the ability to open any single one. Below it each department runs in its own tenant, and each member sees only the projects they were added to and updates their own tasks. Every request carries a role, so what you can see and change is decided server-side. Sessions run on short-lived JWTs with refresh rotation, and task and deadline changes push live over Socket.io. Separate admin and manager dashboards sit on top, with statistics across projects and departments.",
+    "flow": [
+      "Login",
+      "Projects",
+      "Tasks",
+      "Admin dashboard",
+      "Manager dashboard",
+      "Statistics",
+      "Live updates"
+    ],
+    "tags": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ]
+  },
+  "character": [
+    {
+      "label": "player",
+      "value": "Ahmed Hamdi"
+    },
+    {
+      "label": "role",
+      "value": "Full Stack Developer"
+    },
+    {
+      "label": "focus",
+      "value": "Frontend · React, Next.js, TypeScript"
+    },
+    {
+      "label": "back end",
+      "value": "NestJS, MongoDB, PostgreSQL"
+    },
+    {
+      "label": "contact",
+      "value": "ahmed255hamdi@gmail.com"
+    }
+  ],
+  "headerAvatar": false,
+  "characterAvatar": true,
+  "headerTags": [
+    {
+      "label": "region",
+      "value": "Cairo, Egypt"
+    },
+    {
+      "label": "status",
+      "value": "Open to frontend & full-stack roles"
+    }
+  ],
+  "headerArt": true,
+  "headerScene": true,
+  "languagesExclude": [],
+  "cta": {
+    "text": "Open to frontend & full-stack roles — let's build something",
+    "button": "Email",
+    "href": "mailto:ahmed255hamdi@gmail.com"
   }
 }
