@@ -16,15 +16,19 @@
   },
   "about": [
     {
-      "message": "Building dashboards and Arabic-first storefronts in Next.js",
+      "message": "feat(tracker): role-scoped boards, live updates",
       "date": "2026-12-19"
     },
     {
-      "message": "Shipped: Sooq Kasem, a live Arabic produce store",
+      "message": "feat(store): RTL storefront, cart survives login, WhatsApp orders",
       "date": "2026-11-10"
     },
     {
-      "message": "First client work shipped",
+      "message": "feat(sanda): hiring & shift management for part-time teams",
+      "date": "2026-08-20"
+    },
+    {
+      "message": "init: first client work shipped",
       "date": "2025-01-15"
     }
   ],
