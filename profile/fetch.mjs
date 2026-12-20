@@ -197,7 +197,6 @@ for (const repo of repos) {
 }
 const langItems = [...langTotals.entries()]
   .sort((a, b) => b[1] - a[1])
-  .slice(0, 12)
   .map(([name, size]) => ({ name, size }));
 
 const data = {

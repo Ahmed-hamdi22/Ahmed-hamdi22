@@ -28,15 +28,18 @@
   <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/stack-light.svg" alt="Ahmed's stack: React, Next.js, TypeScript, Node.js, NestJS, MongoDB, PostgreSQL" width="100%">
 </picture>
 
-<picture>
+<table>
+<tr>
+<td width="49%" align="center" valign="top"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/stats-dark.svg">
   <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/stats-light.svg" alt="Ahmed's GitHub stats as towers of blocks" width="100%">
-</picture>
-
-<picture>
+</picture></td>
+<td width="49%" align="center" valign="top"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/languages-dark.svg">
   <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/languages-light.svg" alt="The languages Ahmed writes most" width="100%">
-</picture>
+</picture></td>
+</tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/streak-dark.svg">
