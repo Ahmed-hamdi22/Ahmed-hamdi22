@@ -68,11 +68,6 @@
 </tr>
 </table>
 
-<a href="mailto:ahmed255hamdi@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/cta-dark.svg">
-  <img src="https://raw.githubusercontent.com/Ahmed-hamdi22/Ahmed-hamdi22/main/profile/cards/cta-light.svg" alt="Open to frontend and full-stack roles, let's build something - email Ahmed" width="100%">
-</picture></a>
-
 <table>
 <tr>
 <td width="23%" align="center" valign="top"><a href="https://github.com/Ahmed-hamdi22"><picture>

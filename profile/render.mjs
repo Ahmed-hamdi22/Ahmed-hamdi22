@@ -196,7 +196,6 @@ const featIdx = Math.min(Math.max(0, config.featuredProject | 0), config.project
 const projectCells = config.projects.map((p, i) => ({ p, i })).filter((x) => x.i !== featIdx).map(({ p, i }) =>
   cell(`<a href="${p.link}">${picture('project-' + (i + 1), `${p.name} - ${p.description}`)}</a>`, '32%'));
 blocks.push(table([row(projectCells)]));
-blocks.push(`<a href="${(config.cta && config.cta.href) || 'mailto:ahmed255hamdi@gmail.com'}">${picture('cta', a.cta || 'Open to frontend and full-stack roles')}</a>`);
 
 const linkCells = config.links.map((l, i) =>
   cell(`<a href="${l.href}">${picture('link-' + (i + 1), l.label)}</a>`, '23%'));
@@ -224,7 +223,6 @@ const body = (theme) => [
   fig(theme, 'streak'),
   fig(theme, 'projects-heading'),
   rowOf(theme, ['project-1', 'project-2', 'project-3', 'project-4'].filter((n) => n !== 'project-' + (config.featuredProject + 1)), 'links'),
-  fig(theme, 'cta'),
   rowOf(theme, ['link-1', 'link-2', 'link-3', 'link-4'], 'links'),
   fig(theme, 'footer'),
 ].join('\n');

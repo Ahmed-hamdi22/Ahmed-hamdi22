@@ -776,7 +776,6 @@ export async function buildAll(ctx) {
     if (i === featIdx) continue;
     out.push(await project(at(), i));
   }
-  out.push(await cta(at()));
   for (let i = 0; i < ctx.config.links.length; i++) out.push(await link(at(), i));
   out.push(await footer(at()));
   return out;

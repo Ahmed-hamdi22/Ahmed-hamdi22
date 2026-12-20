@@ -174,8 +174,7 @@
     "footer": "git push origin main",
     "build": "What Ahmed builds: dashboards, Arabic-first storefronts, admin panels, REST APIs, auth and payments",
     "current": "Project Tracker, the project Ahmed is building now",
-    "character": "Ahmed Hamdi at a glance",
-    "cta": "Open to frontend and full-stack roles, let's build something - email Ahmed"
+    "character": "Ahmed Hamdi at a glance"
   },
   "statsCard": {
     "metrics": [
@@ -341,10 +340,5 @@
   ],
   "headerArt": true,
   "headerScene": true,
-  "languagesExclude": [],
-  "cta": {
-    "text": "Open to frontend & full-stack roles — let's build something",
-    "button": "Email",
-    "href": "mailto:ahmed255hamdi@gmail.com"
-  }
+  "languagesExclude": []
 }
