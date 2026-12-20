@@ -133,6 +133,9 @@ for (const slug of [...new Set([...config.stack.map((s) => s.icon), ...config.li
 // ---------------------------------------------------------------- cards
 
 await fs.mkdir(CARDS, { recursive: true });
+for (const f of await fs.readdir(CARDS)) {
+  if (f.endsWith('.svg')) await fs.unlink(path.join(CARDS, f));
+}
 
 const written = [];
 const themes = {};
@@ -177,7 +180,10 @@ const table = (rows) => `<table>\n${rows.join('\n')}\n</table>`;
 const a = config.alt;
 const blocks = [];
 blocks.push(picture('header', a.header));
+blocks.push(picture('character', a.character));
 blocks.push(picture('about', a.about));
+blocks.push(picture('current', a.current));
+blocks.push(picture('build', a.build));
 blocks.push(picture('stack', a.stack));
 blocks.push(table([row([
   cell(picture('stats', a.stats), '49%'),
@@ -186,11 +192,11 @@ blocks.push(table([row([
 blocks.push(picture('streak', a.streak));
 blocks.push(picture('projects-heading', a.projects));
 
-const projectCells = config.projects.map((p, i) =>
-  cell(`<a href="${p.link}">${picture('project-' + (i + 1), `${p.name} - ${p.description}`)}</a>`, '49%'));
-const projectRows = [];
-for (let i = 0; i < projectCells.length; i += 2) projectRows.push(row(projectCells.slice(i, i + 2)));
-blocks.push(table(projectRows));
+const featIdx = Math.min(Math.max(0, config.featuredProject | 0), config.projects.length - 1);
+const projectCells = config.projects.map((p, i) => ({ p, i })).filter((x) => x.i !== featIdx).map(({ p, i }) =>
+  cell(`<a href="${p.link}">${picture('project-' + (i + 1), `${p.name} - ${p.description}`)}</a>`, '32%'));
+blocks.push(table([row(projectCells)]));
+blocks.push(`<a href="${(config.cta && config.cta.href) || 'mailto:ahmed255hamdi@gmail.com'}">${picture('cta', a.cta || 'Open to frontend and full-stack roles')}</a>`);
 
 const linkCells = config.links.map((l, i) =>
   cell(`<a href="${l.href}">${picture('link-' + (i + 1), l.label)}</a>`, '23%'));
@@ -209,13 +215,16 @@ const rowOf = (theme, names, cls) => `<div class="${cls}">${names.map((n) => fig
 
 const body = (theme) => [
   fig(theme, 'header'),
+  fig(theme, 'character'),
   fig(theme, 'about'),
+  fig(theme, 'current'),
+  fig(theme, 'build'),
   fig(theme, 'stack'),
   rowOf(theme, ['stats', 'languages'], 'pairs'),
   fig(theme, 'streak'),
   fig(theme, 'projects-heading'),
-  rowOf(theme, ['project-1', 'project-2'], 'pairs'),
-  rowOf(theme, ['project-3', 'project-4'], 'pairs'),
+  rowOf(theme, ['project-1', 'project-2', 'project-3', 'project-4'].filter((n) => n !== 'project-' + (config.featuredProject + 1)), 'links'),
+  fig(theme, 'cta'),
   rowOf(theme, ['link-1', 'link-2', 'link-3', 'link-4'], 'links'),
   fig(theme, 'footer'),
 ].join('\n');
