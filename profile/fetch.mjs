@@ -45,14 +45,14 @@ async function gql(query, variables) {
 const now = new Date();
 const yearAgo = new Date(now.getTime() - 365 * 86400000);
 
-// --- repositories: owned, collaborated, and org repos (incl. forks), paginated
+// --- repositories: owned repos (incl. private and forks), paginated
 const repoQuery = `
 query($login: String!, $cursor: String) {
   user(login: $login) {
     login
     createdAt
     followers { totalCount }
-    repositories(first: 100, after: $cursor, ownerAffiliations: [OWNER, COLLABORATOR, ORGANIZATION_MEMBER]) {
+    repositories(first: 100, after: $cursor, ownerAffiliations: OWNER) {
       totalCount
       pageInfo { hasNextPage endCursor }
       nodes {

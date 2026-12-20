@@ -182,8 +182,6 @@
   },
   "statsCard": {
     "metrics": [
-      "commits",
-      "prs",
       "repos"
     ]
   },

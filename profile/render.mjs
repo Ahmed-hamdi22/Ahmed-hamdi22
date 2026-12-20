@@ -185,10 +185,8 @@ blocks.push(picture('about', a.about));
 blocks.push(picture('current', a.current));
 blocks.push(picture('build', a.build));
 blocks.push(picture('stack', a.stack));
-blocks.push(table([row([
-  cell(picture('stats', a.stats), '49%'),
-  cell(picture('languages', a.languages), '49%'),
-])]));
+blocks.push(picture('stats', a.stats));
+blocks.push(picture('languages', a.languages));
 blocks.push(picture('streak', a.streak));
 blocks.push(picture('projects-heading', a.projects));
 
@@ -219,7 +217,8 @@ const body = (theme) => [
   fig(theme, 'current'),
   fig(theme, 'build'),
   fig(theme, 'stack'),
-  rowOf(theme, ['stats', 'languages'], 'pairs'),
+  fig(theme, 'stats'),
+  fig(theme, 'languages'),
   fig(theme, 'streak'),
   fig(theme, 'projects-heading'),
   rowOf(theme, ['project-1', 'project-2', 'project-3', 'project-4'].filter((n) => n !== 'project-' + (config.featuredProject + 1)), 'links'),

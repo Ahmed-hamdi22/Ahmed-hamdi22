@@ -469,14 +469,41 @@ ${inner}
 
 export async function stats(ctx) {
   const { c, data, sample, config } = ctx;
-  const W = 630, H = 320;
   const names = { commits: 'commits', prs: 'PRs', issues: 'issues', stars: 'stars', repos: 'repos' };
-  const wanted = (config.statsCard && config.statsCard.metrics) || ['commits', 'prs', 'issues', 'stars', 'repos'];
-  // a zero is not a stat: whatever the numbers say, it never gets a tower
+  const wanted = (config.statsCard && config.statsCard.metrics) || ['repos'];
+  // a zero is not a stat: whatever the numbers say, it never gets shown
   const rows = wanted
     .map((key) => ({ key, value: Number(data.stats[key]) || 0, text: names[key] || key }))
     .filter((row) => row.value > 0);
 
+  const scope = data.scope || {};
+  const note = scope.commitsScope === 'all time'
+    ? (scope.includesPrivate ? 'all time · incl. private repos' : 'all time · public repos')
+    : 'last 12 months · public repos';
+
+  // When only a single metric is shown (e.g. repos), render a clean full-width banner card.
+  if (rows.length <= 1) {
+    const W = 1280, H = 136;
+    const item = rows[0] || { key: 'repos', value: 0, text: 'repos' };
+    const texts = ['stats', String(item.value), item.text, note];
+    const blocks = 8;
+    const blockW = 28, blockH = 20, blockGap = 6;
+    const rightX = W - PAD - blocks * (blockW + blockGap) + blockGap;
+    const parts = [];
+    for (let b = 0; b < blocks; b++) {
+      const d = (b / (blocks + 2)) * BUILD + 0.1;
+      parts.push(`<rect class="sq pop" ${delay(d)} x="${rightX + b * (blockW + blockGap)}" y="58" width="${blockW}" height="${blockH}" rx="4" fill="${b === blocks - 1 ? c.shades[4] : c.shades[3]}"/>`);
+    }
+    const body = `${label(PAD, 42, 'stats')}
+<text class="fg fade" ${delay(0.2)} x="${PAD}" y="94" font-size="44">${item.value}</text>
+<text class="mut fade" ${delay(0.28)} x="${PAD + textW(String(item.value), 44) + 18}" y="90" font-size="20">${esc(item.text)}</text>
+${parts.join('\n')}
+<text class="mut" x="${PAD}" y="120" font-size="12">${esc(note)}</text>
+${sample ? badge(c, W - PAD, 42, 'Sample data') : ''}`;
+    return { name: 'stats', w: W, h: H, texts, svg: await shell({ w: W, h: H, c, body, texts, fontFormat: ctx.fontFormat, fontFamily: ctx.fontFamily }) };
+  }
+
+  const W = 630, H = 320;
   const texts = rows.map((r) => r.text).concat(rows.map((r) => String(r.value)));
   const max = Math.max(1, ...rows.map((r) => r.value));
   const blockH = 15, blockGap = 4;
@@ -497,13 +524,6 @@ export async function stats(ctx) {
 <text class="mut" x="${cx}" y="${baseY + 26}" text-anchor="middle" font-size="${fitSize(row.text, 14, pitch - 6)}">${esc(row.text)}</text>`);
   });
 
-  // Say exactly what the numbers cover, straight from the fetched data:
-  // with a PAT the totals are all-time and include private repos; the older
-  // public-only snapshot is last-12-months and must say so.
-  const scope = data.scope || {};
-  const note = scope.commitsScope === 'all time'
-    ? (scope.includesPrivate ? 'all time · incl. private repos' : 'all time · public repos')
-    : 'last 12 months · public repos';
   const body = `${label(PAD, 46, 'stats')}\n${parts.join('\n')}\n<text class="mut" x="${PAD}" y="310" font-size="11">${esc(note)}</text>\n${sample ? badge(c, 586, 44, 'Sample data') : ''}`;
   return { name: 'stats', w: W, h: H, texts, svg: await shell({ w: W, h: H, c, body, texts, fontFormat: ctx.fontFormat, fontFamily: ctx.fontFamily }) };
 }
@@ -512,55 +532,91 @@ export async function stats(ctx) {
 
 export async function languages(ctx) {
   const { c, data, sample, config } = ctx;
-  const W = 630, H = 350;
-  // Ahmed wants his breadth shown — PHP and C++ included — so
-  // config.languagesExclude is empty. Anything ever listed there is hidden
-  // and the shares renormalized over what remains (fetch.mjs drops them
-  // too; filtering again here keeps older data snapshots clean). The
-  // footnote never names what was excluded. Six languages are named
-  // before the rest fold into Other, so smaller ones still show.
+  const W = 1280;
+  // Filter any excluded languages and renormalize.
   const exclude = new Set(((config && config.languagesExclude) || []).map((n) => String(n).toLowerCase()));
   const all = data.languages.items.filter((i) => !exclude.has(i.name.toLowerCase()));
-  const head = all.slice(0, 6);
-  const tailSize = all.slice(6).reduce((a, b) => a + b.size, 0);
-  const entries = tailSize > 0 ? [...head, { name: 'Other', size: tailSize }] : head;
-  const total = entries.reduce((a, b) => a + b.size, 0) || 1;
-  const palette = [c.shades[4], c.shades[3], c.shades[2], c.shades[1], c.accent || '#E8935C', '#8B7BD8', c.sub];
+  const totalAll = all.reduce((a, b) => a + b.size, 0) || 1;
 
-  // one square is one percent, and the squares always add up to 100
-  const squares = entries.map((e) => Math.max(1, Math.round((e.size / total) * 100)));
+  // Top 6 named languages, then highlighted extra languages (C++, Go) if
+  // present, with Other ALWAYS placed last underneath them.
+  const mainHead = all.slice(0, 6);
+  const rest = all.slice(6);
+  const featuredExtraNames = ['c++', 'go'];
+  const featuredColors = { 'c++': '#F04F7D', go: '#00ADD8' };
+  const featuredExtras = [];
+  for (const fname of featuredExtraNames) {
+    const found = rest.find((r) => r.name.toLowerCase() === fname);
+    if (found) featuredExtras.push(found);
+  }
+  const featuredSet = new Set(featuredExtras.map((f) => f.name.toLowerCase()));
+  const otherSize = rest
+    .filter((r) => !featuredSet.has(r.name.toLowerCase()))
+    .reduce((a, b) => a + b.size, 0);
+
+  const mainPalette = [c.shades[4], c.shades[3], c.shades[2], c.shades[1], c.accent || '#E8935C', '#8B7BD8'];
+  const waffleEntries = otherSize > 0
+    ? [...mainHead, { name: 'Other', size: otherSize }]
+    : [...mainHead];
+
+  // Legend order: top 6 -> C++ -> Go -> Other (below C++ and Go)
+  const legendEntries = [
+    ...mainHead.map((e, i) => ({ ...e, color: mainPalette[i] || c.sub, isWaffle: true })),
+    ...featuredExtras.map((e) => ({
+      ...e,
+      color: featuredColors[e.name.toLowerCase()] || c.sub,
+      isWaffle: false,
+      labelOverride: (e.size / totalAll) * 100 < 0.5 ? '<1%' : `${Math.round((e.size / totalAll) * 100)}%`,
+    })),
+    ...(otherSize > 0 ? [{ name: 'Other', size: otherSize, color: c.sub, isWaffle: true }] : []),
+  ];
+
+  // One square = 1% across the 20×5 grid (always adds up to 100).
+  const waffleTotal = waffleEntries.reduce((a, b) => a + b.size, 0) || 1;
+  const squares = waffleEntries.map((e) => Math.max(1, Math.round((e.size / waffleTotal) * 100)));
   squares[0] += 100 - squares.reduce((a, b) => a + b, 0);
+  const squareByName = Object.fromEntries(waffleEntries.map((e, i) => [e.name.toLowerCase(), squares[i]]));
 
-  const texts = entries.map((i) => i.name).concat(squares.map((n) => n + '%'), ['languages', '1 square = 1%']);
-  const cell = 19, gap = 3;
-  const gx = PAD, gy = 84;
+  const legendStartY = 98;
+  const rowStep = 24;
+  const H = Math.max(326, legendStartY + legendEntries.length * rowStep + 26);
+
+  const texts = legendEntries.map((i) => i.name)
+    .concat(legendEntries.map((e) => e.labelOverride || `${squareByName[e.name.toLowerCase()] || 0}%`), ['languages', '1 square = 1%']);
+
+  const cell = 32, gap = 6;
+  const gx = PAD, gy = 86;
   const parts = [];
 
   const order = [];
-  entries.forEach((e, i) => { for (let n = 0; n < squares[i] && order.length < 100; n++) order.push(palette[i]); });
+  waffleEntries.forEach((e, i) => {
+    const col = e.name === 'Other' ? c.sub : (mainPalette[i] || c.sub);
+    for (let n = 0; n < squares[i] && order.length < 100; n++) order.push(col);
+  });
   while (order.length < 100) order.push(c.shades[0]);
 
-  for (let row = 0; row < 10; row++) {
-    for (let col = 0; col < 10; col++) {
-      const idx = row * 10 + col;
+  for (let row = 0; row < 5; row++) {
+    for (let col = 0; col < 20; col++) {
+      const idx = row * 20 + col;
       const x = gx + col * (cell + gap);
       const y = gy + row * (cell + gap);
-      parts.push(`<rect class="sq pop" ${delay((idx / 100) * BUILD)} x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${order[idx]}"/>`);
+      parts.push(`<rect class="sq pop" ${delay((idx / 100) * BUILD)} x="${x}" y="${y}" width="${cell}" height="${cell}" rx="5" fill="${order[idx]}"/>`);
     }
   }
 
-  const lx = 300;
-  entries.forEach((p, i) => {
-    const y = 104 + i * 30;
-    parts.push(`<rect x="${lx}" y="${y - 11}" width="12" height="12" rx="2" fill="${palette[i]}"/>
-<text class="fg" x="${lx + 22}" y="${y}" font-size="14">${esc(p.name)}</text>
-<text class="mut" x="586" y="${y}" font-size="14" text-anchor="end">${squares[i]}%</text>`);
+  const lx = 860;
+  legendEntries.forEach((p, i) => {
+    const y = legendStartY + i * rowStep;
+    const pctText = p.labelOverride || `${squareByName[p.name.toLowerCase()] || 0}%`;
+    parts.push(`<rect x="${lx}" y="${y - 12}" width="13" height="13" rx="3" fill="${p.color}"/>
+<text class="fg" x="${lx + 24}" y="${y}" font-size="15">${esc(p.name)}</text>
+<text class="mut" x="${W - PAD}" y="${y}" font-size="15" text-anchor="end">${esc(pctText)}</text>`);
   });
 
   const basis = data.languages.basis || 'by code size';
-  const body = `${label(PAD, 46, 'languages')}\n${parts.join('\n')}
-<text class="mut" x="${PAD}" y="332" font-size="12">1 square = 1% · ${esc(basis)}</text>
-${sample ? badge(c, 586, 44, 'Sample data') : ''}`;
+  const body = `${label(PAD, 48, 'languages')}\n${parts.join('\n')}
+<text class="mut" x="${PAD}" y="${H - 22}" font-size="12">1 square = 1% · ${esc(basis)}</text>
+${sample ? badge(c, W - PAD, 46, 'Sample data') : ''}`;
   return { name: 'languages', w: W, h: H, texts, svg: await shell({ w: W, h: H, c, body, texts, fontFormat: ctx.fontFormat, fontFamily: ctx.fontFamily }) };
 }
 
